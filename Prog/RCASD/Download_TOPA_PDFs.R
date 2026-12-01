@@ -25,8 +25,11 @@ library(pdftools)
 
 # Update with labels of specific files to download
 file_list <- c(
-  "October 12-16, 2026",
-  "October 5-9, 2026"
+  "November 16-20, 2026",
+  "November 9-13, 2026",
+  "November 2-6, 2026",
+  "October 26-30, 2026",
+  "October 19-23, 2026"
 )
 
 output_root_folder <- "C:/DCData/Libraries/DHCD/Raw/RCASD"

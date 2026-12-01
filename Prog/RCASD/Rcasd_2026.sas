@@ -19,7 +19,7 @@
 %DCData_lib( MAR )
 
 %Rcasd_read_all_files( 
-  revisions=%str(Add notices for Oct 5 to 16, 2026.),
+  revisions=%str(Add notices for Oct 19 to Nov 20, 2026.),
   year=2026,
   infilelist=
     Weekly TOPA Report December 29-January 2.txt
@@ -64,4 +64,9 @@
     Weekly TOPA Report September 28-October 2.txt
     Weekly TOPA Report October 5-9.txt
     Weekly TOPA Report October 12-16.txt
+    Weekly TOPA Report October 19-23.txt
+    Weekly TOPA Report October 26-30.txt
+    Weekly TOPA Report November 2-6.txt
+    Weekly TOPA Report November 9-13.txt
+    Weekly TOPA Report November 16-20.txt
 )
